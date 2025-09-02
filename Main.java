@@ -1,4 +1,3 @@
-package Projects.musicPlayerPro;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -13,8 +12,7 @@ import javax.sound.sampled.UnsupportedAudioFileException;
 
 public class Main {
     public static void main(String[] args) {
-        String filePath = "C:\\Users\\Ankush Gupta\\OneDrive\\Desktop\\n" + //
-                "ewJava\\Projects\\musicPlayerPro\\music.wav";
+        String filePath = "Music-Player\\music.wav";
         File audioFile = new File(filePath);
         try (Scanner scanner = new Scanner(System.in);
                 AudioInputStream audioInputStream = AudioSystem.getAudioInputStream(audioFile)) {
